@@ -8,6 +8,7 @@
   --green:#0f7a35;
   --orange:#ff9f1c;
 }
+@font-face{font-family:'Trajan Pro';font-weight:400;font-display:swap;src:url(assets/TrajanPro-Regular.ttf) format('truetype')}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;overflow-x:clip}
 body{
@@ -86,8 +87,8 @@ main>footer{z-index:1}
   font-family:'Kaushan Script',cursive;font-size:clamp(1.05rem,3.2vw,1.6rem);color:#ffe9a8;margin-bottom:10px;
 }
 .name{
-  display:block;font-family:'Allura',cursive;font-weight:400;
-  font-size:clamp(3.2rem,11vw,6.2rem);color:#ffb8d6;text-shadow:0 3px 0 rgba(0,0,0,.35);
+  display:block;font-family:'Trajan Pro',serif;font-weight:400;
+  font-size:clamp(2rem,8vw,4.4rem);color:#ffb8d6;text-shadow:0 3px 0 rgba(0,0,0,.35);
   margin-bottom:-.1em;transform:rotate(-3deg);
 }
 .title{
