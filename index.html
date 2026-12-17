@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Samrin's Punjabi Night · 21.12.2026</title>
+  <meta name="description" content="You're invited to Samrin's Punjabi Night — Monday, 21 December 2026, 5:00 PM at Periyar Pavilion, Thottumugham, Aluva. Dress code: bright colour!">
+  <meta name="theme-color" content="#8e0b25">
+  <meta property="og:title" content="Samrin's Punjabi Night">
+  <meta property="og:description" content="Monday · 21.12.2026 · 5:00 PM · Periyar Pavilion, Aluva · Dress code: Bright Colour">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://samrin-panjabi-night.vercel.app/">
+  <meta property="og:image" content="https://samrin-panjabi-night.vercel.app/og.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://samrin-panjabi-night.vercel.app/og.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Allura&family=Kaushan+Script&family=Poppins:wght@400;500;600&family=Rozha+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <canvas id="petals" aria-hidden="true"></canvas>
+  <audio id="bgMusic" src="kudumayi%20(2).mp3" loop preload="auto"></audio>
+  <button class="music-btn" id="musicBtn" type="button" aria-label="Play song" aria-pressed="false" title="Kudumayi">
+    <span class="music-icon" aria-hidden="true">♪</span>
+    <span class="music-label">Play</span>
+  </button>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="sec hero" id="top">
+      <img class="toran" src="assets/top-border.webp" alt="" aria-hidden="true">
+
+      <img class="corner-img hc-bl" src="assets/corner.webp" alt="" aria-hidden="true">
+      <img class="corner-img hc-br" src="assets/corner.webp" alt="" aria-hidden="true">
+
+      <div class="hero-inner">
+        <p class="invited reveal">~ You are cordially invited to ~</p>
+        <h1 class="reveal d1">
+          <span class="name">Samrin's</span>
+          <span class="title">Punjabi<br>Night</span>
+        </h1>
+
+        <div class="chips reveal d2">
+          <span>MONDAY</span>
+          <i></i>
+          <span>21.12.2026</span>
+          <i></i>
+          <span>5:00 PM</span>
+        </div>
+
+        <p class="venue-line reveal d3">Periyar Pavilion · Thottumugham, Aluva</p>
+
+        <a class="scroll-hint reveal d3" href="#date" aria-label="Scroll to details">
+          <span></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============ SAVE THE DATE ============ -->
+    <section class="sec date-sec" id="date">
+      <h2 class="sec-title reveal">Save the Date</h2>
+
+      <div class="frame date-card reveal d1">
+        <img class="corner tl" src="assets/corner.webp" alt="">
+        <img class="corner tr" src="assets/corner.webp" alt="">
+        <img class="corner bl" src="assets/corner.webp" alt="">
+        <img class="corner br" src="assets/corner.webp" alt="">
+
+        <p class="dow">MONDAY</p>
+        <p class="day">21</p>
+        <p class="month">DECEMBER 2026</p>
+        <div class="rule"><span></span><b>✦</b><span></span></div>
+        <p class="time">5:00 PM</p>
+        <p class="small">Dhol · Bhangra · Colours · Celebration</p>
+      </div>
+
+      <div class="countdown reveal d2" id="countdown" aria-live="polite">
+        <div class="cd c-red"><b id="cd-d">00</b><span>Days</span></div>
+        <div class="cd c-green"><b id="cd-h">00</b><span>Hours</span></div>
+        <div class="cd c-pink"><b id="cd-m">00</b><span>Mins</span></div>
+        <div class="cd c-gold"><b id="cd-s">00</b><span>Secs</span></div>
+      </div>
+      <p class="cd-msg" id="cd-msg"></p>
+    </section>
+
+    <!-- ============ DRESS CODE ============ -->
+    <section class="sec dress-sec" id="dress">
+      <h2 class="sec-title light reveal">Dress Code</h2>
+      <p class="dress-word reveal d1" id="dressWord" aria-label="Bright colour">BRIGHT COLOUR</p>
+
+      <div class="swatches reveal d2" aria-hidden="true">
+        <span style="--c:#ff1744"></span>
+        <span style="--c:#ff9100"></span>
+        <span style="--c:#ffd600"></span>
+        <span style="--c:#00c853"></span>
+        <span style="--c:#00b8d4"></span>
+        <span style="--c:#7c4dff"></span>
+        <span style="--c:#ff4fa3"></span>
+      </div>
+
+      <p class="dress-text reveal d3">
+        Come dazzling in your brightest shades — pink, orange, yellow, green and more.<br>
+        Let's paint the night in every colour!
+      </p>
+    </section>
+
+    <!-- ============ VENUE ============ -->
+    <section class="sec venue-sec" id="venue">
+      <h2 class="sec-title reveal">The Venue</h2>
+
+      <div class="frame venue-card reveal d1">
+        <img class="corner tl" src="assets/corner.webp" alt="">
+        <img class="corner tr" src="assets/corner.webp" alt="">
+        <img class="corner bl" src="assets/corner.webp" alt="">
+        <img class="corner br" src="assets/corner.webp" alt="">
+
+        <div class="pin" aria-hidden="true">📍</div>
+        <h3>Periyar Pavilion</h3>
+        <address>
+          Kuttamassery, P.O,<br>
+          Thottumugham, Aluva
+        </address>
+
+        <div class="map">
+          <iframe title="Map to Periyar Pavilion, Aluva" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            src="https://maps.google.com/maps?q=Periyar%20Pavilion%20Thottumugham%20Aluva&amp;z=15&amp;output=embed"></iframe>
+        </div>
+
+        <div class="btns">
+          <a class="btn gold" target="_blank" rel="noopener"
+             href="https://www.google.com/maps/search/?api=1&query=Periyar+Pavilion+Thottumugham+Aluva">Open in Maps</a>
+          <button class="btn green" id="addCal" type="button">Add to Calendar</button>
+          <a class="btn pink" id="waShare" target="_blank" rel="noopener" href="#">Share on WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="sec foot">
+      <p class="foot-small reveal">We can't wait to celebrate with you</p>
+      <p class="foot-big reveal d1">See you on the dance floor!</p>
+      <p class="foot-sign reveal d2">— Samrin</p>
+      <img class="foot-border" src="assets/bottom-border.webp" alt="" aria-hidden="true">
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
