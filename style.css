@@ -12,7 +12,7 @@
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;overflow-x:clip}
 body{
-  font-family:'Poppins',system-ui,sans-serif;
+  font-family:'Trajan Pro',serif;
   color:#fff;background:var(--maroon);
   overflow-x:clip;-webkit-font-smoothing:antialiased;
 }
@@ -27,7 +27,7 @@ img{display:block;max-width:100%}
   border:2px solid var(--gold);
   background:rgba(74,0,13,.88);color:var(--cream);
   backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
-  font:600 .85rem 'Poppins',sans-serif;letter-spacing:.04em;
+  font:600 .85rem 'Trajan Pro',serif;letter-spacing:.04em;
   cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.35);
   transition:transform .2s,background .2s,box-shadow .2s;
 }
@@ -54,7 +54,7 @@ main>footer{z-index:1}
 .foot::after{display:none}
 
 .sec-title{
-  font-family:'Rozha One',serif;font-weight:400;
+  font-family:'Trajan Pro',serif;font-weight:400;
   font-size:clamp(2rem,6vw,3.4rem);letter-spacing:.04em;
   color:var(--maroon);margin-bottom:clamp(28px,5vw,44px);
 }
@@ -84,7 +84,7 @@ main>footer{z-index:1}
   margin-top:clamp(-70px,-5vw,-12px);padding-bottom:30px;
 }
 .invited{
-  font-family:'Kaushan Script',cursive;font-size:clamp(1.05rem,3.2vw,1.6rem);color:#ffe9a8;margin-bottom:10px;
+  font-family:'Trajan Pro',serif;font-size:clamp(1.05rem,3.2vw,1.6rem);color:#ffe9a8;margin-bottom:10px;
 }
 .name{
   display:block;font-family:'Trajan Pro',serif;font-weight:400;
@@ -150,13 +150,13 @@ main>footer{z-index:1}
 .date-card{text-align:center}
 .date-card .dow{font-weight:600;letter-spacing:.5em;padding-left:.5em;font-size:clamp(.9rem,3vw,1.3rem);color:var(--crimson)}
 .date-card .day{
-  font-family:'Rozha One',serif;font-size:clamp(5.5rem,24vw,10rem);line-height:1;
+  font-family:'Trajan Pro',serif;font-size:clamp(5.5rem,24vw,10rem);line-height:1;
   background:linear-gradient(180deg,#e91e63,#b3003c);-webkit-background-clip:text;background-clip:text;color:transparent;
 }
 .date-card .month{font-weight:600;letter-spacing:.3em;font-size:clamp(.95rem,3.4vw,1.5rem);color:var(--green)}
 .rule{display:flex;align-items:center;gap:12px;margin:18px auto;max-width:260px;color:var(--gold-deep)}
 .rule span{flex:1;height:2px;background:linear-gradient(90deg,transparent,var(--gold-deep),transparent)}
-.time{font-family:'Rozha One',serif;font-size:clamp(1.8rem,7vw,2.8rem);color:var(--maroon)}
+.time{font-family:'Trajan Pro',serif;font-size:clamp(1.8rem,7vw,2.8rem);color:var(--maroon)}
 .small{margin-top:8px;font-size:clamp(.78rem,2.6vw,.95rem);letter-spacing:.08em;color:#7a2a38}
 
 .countdown{display:flex;justify-content:center;gap:clamp(8px,2.4vw,18px);margin-top:42px;flex-wrap:wrap}
@@ -164,10 +164,10 @@ main>footer{z-index:1}
   width:clamp(70px,20vw,104px);padding:14px 0 10px;border-radius:18px;color:#fff;
   box-shadow:0 8px 0 rgba(0,0,0,.18),0 14px 24px rgba(80,20,0,.25);
 }
-.cd b{display:block;font-family:'Rozha One',serif;font-weight:400;font-size:clamp(1.7rem,7vw,2.7rem);line-height:1.1}
+.cd b{display:block;font-family:'Trajan Pro',serif;font-weight:400;font-size:clamp(1.7rem,7vw,2.7rem);line-height:1.1}
 .cd span{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;opacity:.92}
 .c-red{background:#c8102e}.c-green{background:#0f7a35}.c-pink{background:#e91e8c}.c-gold{background:#7b1fa2}
-.cd-msg{margin-top:18px;font-family:'Kaushan Script',cursive;font-size:1.4rem;color:var(--maroon)}
+.cd-msg{margin-top:18px;font-family:'Trajan Pro',serif;font-size:1.4rem;color:var(--maroon)}
 
 /* ---------- DRESS CODE (magenta) ---------- */
 .dress-sec{
@@ -178,7 +178,7 @@ main>footer{z-index:1}
     linear-gradient(160deg,#b0125f 0%,#d81b72 45%,#e8195f 100%);
 }
 .dress-word{
-  font-family:'Rozha One',serif;font-size:clamp(2.6rem,12vw,7rem);line-height:1.05;letter-spacing:.03em;
+  font-family:'Trajan Pro',serif;font-size:clamp(2.6rem,12vw,7rem);line-height:1.05;letter-spacing:.03em;
   text-shadow:0 4px 0 rgba(60,0,30,.45);
 }
 .dress-word .w{display:inline-block;white-space:nowrap}
@@ -209,13 +209,13 @@ main>footer{z-index:1}
 .venue-sec .sec-title::after{color:#ffe082}
 .venue-card{max-width:680px}
 .pin{font-size:2.2rem}
-.venue-card h3{font-family:'Rozha One',serif;font-weight:400;font-size:clamp(1.9rem,6.5vw,2.8rem);color:var(--green);margin:4px 0 10px}
+.venue-card h3{font-family:'Trajan Pro',serif;font-weight:400;font-size:clamp(1.9rem,6.5vw,2.8rem);color:var(--green);margin:4px 0 10px}
 .venue-card address{font-style:normal;font-size:clamp(1rem,3.2vw,1.2rem);line-height:1.8;color:var(--crimson);font-weight:500}
 .map{margin:24px 0 8px;border-radius:16px;overflow:hidden;border:3px solid var(--gold-deep);aspect-ratio:16/10;background:#e8e0c8}
 .map iframe{width:100%;height:100%;border:0;display:block}
 .btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:22px}
 .btn{
-  font:600 .9rem 'Poppins',sans-serif;letter-spacing:.05em;text-decoration:none;cursor:pointer;
+  font:600 .9rem 'Trajan Pro',serif;letter-spacing:.05em;text-decoration:none;cursor:pointer;
   padding:13px 22px;border-radius:999px;border:0;color:#fff;box-shadow:0 5px 0 rgba(0,0,0,.2);
   transition:transform .15s,box-shadow .15s;
 }
@@ -235,11 +235,11 @@ main>footer{z-index:1}
 }
 .foot-small{letter-spacing:.2em;text-transform:uppercase;font-size:.8rem;color:#ffe082}
 .foot-big{
-  font-family:'Rozha One',serif;font-size:clamp(2rem,8vw,4.2rem);margin:12px 0;
+  font-family:'Trajan Pro',serif;font-size:clamp(2rem,8vw,4.2rem);margin:12px 0;
   background:linear-gradient(90deg,#ffd54f,#ff9f1c,#ff6fa8,#69f0ae,#ffd54f);background-size:200% auto;
   -webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 8s linear infinite;
 }
-.foot-sign{font-family:'Kaushan Script',cursive;font-size:clamp(1.6rem,5vw,2.2rem);color:#ffb8d6}
+.foot-sign{font-family:'Trajan Pro',serif;font-size:clamp(1.6rem,5vw,2.2rem);color:#ffb8d6}
 .foot-border{width:100%;height:auto;margin-top:clamp(10px,3vw,30px)}
 
 /* ---------- reveal on scroll ---------- */
